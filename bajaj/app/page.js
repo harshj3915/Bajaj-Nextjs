@@ -3,7 +3,7 @@
 import { useState } from 'react';
 
 export default function Home() {
-  const [inputData, setInputData] = useState('["a","1","334","4","R", "$"]');
+  const [inputData, setInputData] = useState('[\"a\",\"1\",\"334\",\"4\",\"R\", \"$\"]');
   const [response, setResponse] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
@@ -69,19 +69,19 @@ export default function Home() {
                     onClick={() => handleTestExample(["a","1","334","4","R", "$"])}
                     className="block w-full text-left px-4 py-3 text-sm bg-blue-100 hover:bg-blue-200 text-gray-900 rounded-md transition-colors font-medium border border-blue-200"
                   >
-                    Example A: ["a","1","334","4","R", "$"]
+                    Example A: [&quot;a&quot;,&quot;1&quot;,&quot;334&quot;,&quot;4&quot;,&quot;R&quot;, &quot;$&quot;]
                   </button>
                   <button
                     onClick={() => handleTestExample(["2","a", "y", "4", "&", "-", "*", "5","92","b"])}
                     className="block w-full text-left px-4 py-3 text-sm bg-green-100 hover:bg-green-200 text-gray-900 rounded-md transition-colors font-medium border border-green-200"
                   >
-                    Example B: ["2","a", "y", "4", "&", "-", "*", "5","92","b"]
+                    Example B: [&quot;2&quot;,&quot;a&quot;, &quot;y&quot;, &quot;4&quot;, &quot;&amp;&quot;, &quot;-&quot;, &quot;*&quot;, &quot;5&quot;,&quot;92&quot;,&quot;b&quot;]
                   </button>
                   <button
                     onClick={() => handleTestExample(["A","ABcD","DOE"])}
                     className="block w-full text-left px-4 py-3 text-sm bg-purple-100 hover:bg-purple-200 text-gray-900 rounded-md transition-colors font-medium border border-purple-200"
                   >
-                    Example C: ["A","ABcD","DOE"]
+                    Example C: [&quot;A&quot;,&quot;ABcD&quot;,&quot;DOE&quot;]
                   </button>
                 </div>
               </div>
@@ -96,7 +96,7 @@ export default function Home() {
                     onChange={(e) => setInputData(e.target.value)}
                     className="w-full p-4 border-2 border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 bg-white text-gray-900 font-mono text-sm"
                     rows={4}
-                    placeholder='["a","1","334","4","R", "$"]'
+                    placeholder='[&quot;a&quot;,&quot;1&quot;,&quot;334&quot;,&quot;4&quot;,&quot;R&quot;, &quot;$&quot;]'
                   />
                 </div>
 
