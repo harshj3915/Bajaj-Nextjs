@@ -157,9 +157,9 @@ export default function Home() {
                 <h3 className="font-bold text-gray-900 mb-3">Response Fields</h3>
                 <ul className="text-sm text-gray-800 space-y-2 font-medium">
                   <li><strong className="text-gray-900">is_success:</strong> Operation status</li>
-                  <li><strong className="text-gray-900">user_id:</strong> harsh_jain_29082003</li>
-                  <li><strong className="text-gray-900">email:</strong> harsh.jain2021@vitstudent.ac.in</li>
-                  <li><strong className="text-gray-900">roll_number:</strong> 21BCE0965</li>
+                  <li><strong className="text-gray-900">user_id:</strong> harsh_kothari_003112004</li>
+                  <li><strong className="text-gray-900">email:</strong> harsh.2022@vitstudent.ac.in</li>
+                  <li><strong className="text-gray-900">roll_number:</strong> 22BCE3655</li>
                   <li><strong className="text-gray-900">odd_numbers:</strong> Array of odd numbers</li>
                   <li><strong className="text-gray-900">even_numbers:</strong> Array of even numbers</li>
                   <li><strong className="text-gray-900">alphabets:</strong> Uppercase alphabets</li>
